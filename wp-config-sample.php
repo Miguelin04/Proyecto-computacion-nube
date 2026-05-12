@@ -22,6 +22,9 @@
 /** The name of the database for WordPress */
 define( 'DB_NAME', 'database_name_here' );
 
+/** Database engine */
+define( 'DB_ENGINE', 'sqlite' );
+
 /** Database username */
 define( 'DB_USER', 'username_here' );
 
